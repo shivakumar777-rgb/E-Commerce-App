@@ -1,0 +1,79 @@
+/* Reset body margin and set base font */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f5f5f5;
+}
+
+/* Generic link style (navbar overrides color) */
+a {
+  text-decoration: none;
+}
+
+/* Responsive grid used by Products page */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+/* Shared form container style used by Add/Edit pages */
+.form-container {
+  max-width: 480px;
+  margin: 2rem auto;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+/* Inputs and textarea */
+form input,
+form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+}
+
+/* Submit button */
+form button {
+  width: 100%;
+  padding: 10px;
+  background: #131921;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+form button:hover {
+  background: #febd69;
+  color: #000;
+}
+
+/* Reusable .btn style (used on cards and cart) */
+.btn {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #131921;
+  color: #fff;
+}
+
+.btn.edit {
+  background: #febd69;
+  color: #000;
+}
+
+.btn.delete {
+  background: #b12704;
+}
+
+.btn.cart {
+  background: #0b7a2a;
+}
